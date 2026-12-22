@@ -1,0 +1,703 @@
+<html xmlns:o='urn:schemas-microsoft-com:office:office'
+xmlns:w='urn:schemas-microsoft-com:office:word'
+xmlns='http://www.w3.org/TR/REC-html40'>
+<head>
+<meta charset="utf-8">
+<title>Internship Project Understanding Assessment - Kiran Academy</title>
+<!--[if gte mso 9]>
+<xml>
+ <w:WordDocument>
+  <w:View>Print</w:View>
+  <w:Zoom>100</w:Zoom>
+  <w:DoNotOptimizeForBrowser/>
+ </w:WordDocument>
+</xml>
+<![endif]-->
+<style>
+  @page {
+    size: 21.0cm 29.7cm;
+    margin: 1.5cm 1.5cm 1.5cm 1.5cm;
+    mso-page-orientation: portrait;
+  }
+  body {
+    font-family: Calibri, "Segoe UI", Arial, sans-serif;
+    font-size: 10pt;
+    color: #1a202c;
+    line-height: 1.35;
+  }
+  .sheet-page {
+    page-break-after: always;
+    mso-break-type: section-break;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+  }
+  .page-header {
+    width: 100%;
+    border-bottom: 1.5px solid #CBD5E0;
+    padding-bottom: 6px;
+    margin-bottom: 12px;
+  }
+  .logo-title {
+    font-size: 18pt;
+    font-weight: bold;
+  }
+  .logo-kiran { color: #E53E3E; }
+  .logo-academy { color: #1A365D; }
+  .logo-sub { font-size: 8pt; color: #718096; }
+  .header-enquiry {
+    float: right;
+    font-size: 11pt;
+    font-weight: bold;
+    color: #1A202C;
+  }
+  h1.main-title {
+    text-align: center;
+    font-size: 16pt;
+    font-weight: bold;
+    color: #1A365D;
+    margin-top: 15px;
+    margin-bottom: 4px;
+  }
+  h2.sub-title {
+    text-align: center;
+    font-size: 12pt;
+    font-weight: bold;
+    color: #B7791F;
+    margin-top: 0;
+    margin-bottom: 18px;
+  }
+  h3.part-title {
+    font-size: 12pt;
+    font-weight: bold;
+    color: #1A365D;
+    border-bottom: 1.5px solid #CBD5E0;
+    padding-bottom: 3px;
+    margin-top: 14px;
+    margin-bottom: 8px;
+  }
+  h4.q-title {
+    font-size: 10pt;
+    font-weight: bold;
+    color: #2D3748;
+    margin-top: 8px;
+    margin-bottom: 4px;
+  }
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 6px;
+    margin-bottom: 10px;
+    font-size: 9pt;
+  }
+  table.data-table th {
+    background-color: #1A365D;
+    color: #FFFFFF;
+    font-weight: bold;
+    padding: 5px 6px;
+    border: 1px solid #1A365D;
+    text-align: left;
+  }
+  table.data-table td {
+    border: 1px solid #CBD5E0;
+    padding: 4px 6px;
+    vertical-align: top;
+  }
+  .text-answer {
+    background-color: #F7FAFC;
+    border-left: 3px solid #3182CE;
+    padding: 6px 10px;
+    font-size: 9.5pt;
+    margin-bottom: 8px;
+  }
+  .stat-highlight {
+    font-weight: bold;
+    color: #1A365D;
+    margin: 6px 0;
+  }
+  .eval-score-box {
+    margin-top: 12px;
+    padding: 8px;
+    background-color: #F7FAFC;
+    border: 1px solid #CBD5E0;
+    font-weight: bold;
+  }
+  .page-footer {
+    font-size: 8pt;
+    color: #718096;
+    border-top: 1px solid #E2E8F0;
+    padding-top: 5px;
+    margin-top: 18px;
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= PAGE 1 ================= -->
+<div class="sheet-page" contenteditable="true">
+  <div class="page-header">
+    <div class="logo-area">
+      <div class="logo-title"><span class="logo-kiran">Kiran</span><span class="logo-academy">Academy</span></div>
+      <div class="logo-sub">IT Training & Placement</div>
+    </div>
+    <div class="header-enquiry">Enquiry: 8888809416</div>
+  </div>
+
+  <div class="content-area">
+    <h1 class="main-title">INTERNSHIP PROJECT UNDERSTANDING ASSESSMENT</h1>
+    <h2 class="sub-title">Java Student Template</h2>
+
+    <p class="purpose-text">
+      <strong>Purpose:</strong> To verify that the student has explored, understood, modified, and can explain the project they implemented and uploaded to GitHub.
+    </p>
+
+    <table class="data-table" style="margin-top: 30px;">
+      <thead>
+        <tr>
+          <th style="width: 35%;">Student Information</th>
+          <th style="width: 65%;">Details</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Student Name</strong></td>
+          <td>Vishwajeet Patil</td>
+        </tr>
+        <tr>
+          <td><strong>Batch</strong></td>
+          <td>Java Full Stack Development / Internship Batch</td>
+        </tr>
+        <tr>
+          <td><strong>Project Name</strong></td>
+          <td>Recruitment &amp; Placement Management System (RPMS)</td>
+        </tr>
+        <tr>
+          <td><strong>GitHub Repository URL</strong></td>
+          <td>https://github.com/VishwajeetPatil27/Internship-program-by-kiran</td>
+        </tr>
+        <tr>
+          <td><strong>Date</strong></td>
+          <td>22-11-2026</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="page-footer">
+    <div>Kiran Academy | Java Project Understanding Assessment</div>
+    <div>Page 1</div>
+  </div>
+</div>
+
+<!-- ================= PAGE 2 ================= -->
+<div class="sheet-page" contenteditable="true">
+  <div class="page-header">
+    <div class="logo-area">
+      <div class="logo-title"><span class="logo-kiran">Kiran</span><span class="logo-academy">Academy</span></div>
+      <div class="logo-sub">IT Training & Placement</div>
+    </div>
+    <div class="header-enquiry">Enquiry: 8888809416</div>
+  </div>
+
+  <div class="content-area">
+    <h3 class="part-title">Part A - Project Overview</h3>
+
+    <h4 class="q-title">1. Explain the project in 5-8 sentences in your own words.</h4>
+    <div class="text-answer">
+      My project is a Java and MySQL-based Recruitment &amp; Placement Management System (RPMS) built to manage campus hiring drives smoothly. In this system, student profiles are stored with academic records like qualification, passing year, aggregate percentage, active backlogs, and primary technology. Visiting companies can register and post job openings along with their eligibility cut-offs like minimum percentage, acceptable passing years, and allowed backlogs. When a candidate applies for any job, the system automatically checks whether the student meets all criteria before creating the application. If the candidate does not satisfy the requirements, the system rejects the application immediately and displays exact failure reasons. It also prevents duplicate applications for the same job. Shortlisted candidates progress through interview rounds, offer letters are generated, and final placement records are maintained. Overall, it replaces error-prone manual spreadsheets with an automated, reliable system.
+    </div>
+
+    <h4 class="q-title">2. What business problem does this project solve?</h4>
+    <div class="text-answer">
+      This project solves the problem of manual, disorganized tracking during campus placement drives. Training institutes and colleges have to verify hundreds of candidate resumes against strict company eligibility rules (percentage cutoffs, passing year range, active backlogs). Manually checking these leads to human errors, duplicate submissions, missed deadlines, and lost student records. RPMS solves this by providing an automated eligibility check engine, duplicate prevention, centralized database storage, and quick analytical reporting (like technology-wise candidate counts).
+    </div>
+
+    <h3 class="part-title" style="margin-top: 14px;">Part B - Project Structure Understanding</h3>
+
+    <h4 class="q-title">3. Write the total number of Java classes used in the project.</h4>
+    <div class="stat-highlight">Total Java Classes: <u>25</u> (22 classes and 3 DAO interfaces)</div>
+
+    <h4 class="q-title">4. Write at least 15 important classes and explain their purpose.</h4>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th style="width: 5%;">No.</th>
+          <th style="width: 22%;">Class Name</th>
+          <th style="width: 28%;">Package</th>
+          <th style="width: 45%;">Purpose</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>RecruitmentApp</td><td>com.kiranacademy.rpms.app</td><td>Main entry point containing the console-based menu loop (1 to 6) for user interaction.</td></tr>
+        <tr><td>2</td><td>Candidate</td><td>com.kiranacademy.rpms.model</td><td>Model POJO class representing a student profile (code, name, email, marks, backlogs, tech).</td></tr>
+        <tr><td>3</td><td>Job</td><td>com.kiranacademy.rpms.model</td><td>Model class representing company job openings with salary range and eligibility criteria.</td></tr>
+        <tr><td>4</td><td>Application</td><td>com.kiranacademy.rpms.model</td><td>Model class representing a job application linking candidate ID, job ID, and application status.</td></tr>
+        <tr><td>5</td><td>Company</td><td>com.kiranacademy.rpms.model</td><td>Model class storing recruiting company information (name, industry, location, HR details).</td></tr>
+        <tr><td>6</td><td>Interview</td><td>com.kiranacademy.rpms.model</td><td>Model class representing scheduled interview rounds with round type, mode, and status.</td></tr>
+        <tr><td>7</td><td>Offer</td><td>com.kiranacademy.rpms.model</td><td>Model class storing offer letters issued to selected candidates with package LPA and offer status.</td></tr>
+        <tr><td>8</td><td>Placement</td><td>com.kiranacademy.rpms.model</td><td>Model class storing finalized placements linking candidate, company, job, and joining status.</td></tr>
+        <tr><td>9</td><td>CandidateDAO</td><td>com.kiranacademy.rpms.dao</td><td>Interface defining database operations for candidates (save, update, findById, findAll, etc.).</td></tr>
+        <tr><td>10</td><td>CandidateDAOImpl</td><td>com.kiranacademy.rpms.dao</td><td>JDBC implementation class of CandidateDAO executing SQL queries on candidates table.</td></tr>
+        <tr><td>11</td><td>JobDAO</td><td>com.kiranacademy.rpms.dao</td><td>Interface declaring database operations for job postings (findById, findOpenJobs).</td></tr>
+        <tr><td>12</td><td>JobDAOImpl</td><td>com.kiranacademy.rpms.dao</td><td>JDBC implementation class of JobDAO querying active job openings from jobs table.</td></tr>
+        <tr><td>13</td><td>ApplicationDAO</td><td>com.kiranacademy.rpms.dao</td><td>Interface defining database operations for applications (save, exists check, updateStatus).</td></tr>
+        <tr><td>14</td><td>ApplicationDAOImpl</td><td>com.kiranacademy.rpms.dao</td><td>JDBC implementation managing application persistence in applications table in MySQL.</td></tr>
+        <tr><td>15</td><td>ApplicationService</td><td>com.kiranacademy.rpms.service</td><td>Coordinates job applications: verifies existence, checks duplicates, checks eligibility, and saves.</td></tr>
+      </tbody>
+    </table>
+
+    <h4 class="q-title">5. Package Summary</h4>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th style="width: 20%;">Package</th>
+          <th style="width: 15%;">No. of Classes</th>
+          <th style="width: 65%;">Purpose</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>model</td><td>7</td><td>Entity/POJO classes representing business domain data with private variables, getters, and setters.</td></tr>
+        <tr><td>dao</td><td>6</td><td>Data Access Object layer handling all JDBC operations, SQL queries, and mapping ResultSet rows to objects.</td></tr>
+        <tr><td>service</td><td>5</td><td>Business logic layer containing validation rules, eligibility engine, duplicate checking, and reporting.</td></tr>
+        <tr><td>util</td><td>2</td><td>Utility classes providing database connection management (DBConnection) and input validation (ValidationUtil).</td></tr>
+        <tr><td>exception</td><td>4</td><td>Custom unchecked exceptions for business rule failures (CandidateNotEligibleException, DuplicateApplicationException, etc.).</td></tr>
+        <tr><td>app</td><td>1</td><td>Presentation layer containing RecruitmentApp with console menu, Scanner inputs, and service routing.</td></tr>
+        <tr><td>Other</td><td>0</td><td>Workspace also has standalone internship tasks (CabBookingChatbot.java, ShoppingBill, etc.).</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="page-footer">
+    <div>Kiran Academy | Java Project Understanding Assessment</div>
+    <div>Page 2</div>
+  </div>
+</div>
+
+<!-- ================= PAGE 3 ================= -->
+<div class="sheet-page" contenteditable="true">
+  <div class="page-header">
+    <div class="logo-area">
+      <div class="logo-title"><span class="logo-kiran">Kiran</span><span class="logo-academy">Academy</span></div>
+      <div class="logo-sub">IT Training & Placement</div>
+    </div>
+    <div class="header-enquiry">Enquiry: 8888809416</div>
+  </div>
+
+  <div class="content-area">
+    <h3 class="part-title">Part C - Functions / Methods Understanding</h3>
+    <h4 class="q-title">6. Write at least 20 methods used in your project. Do not write only the method name; explain what each method does.</h4>
+
+    <table class="data-table" style="font-size: 8.2pt;">
+      <thead>
+        <tr>
+          <th style="width: 4%;">No.</th>
+          <th style="width: 20%;">Method Name</th>
+          <th style="width: 18%;">Class Name</th>
+          <th style="width: 22%;">Parameters / Return Type</th>
+          <th style="width: 36%;">Purpose</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>getConnection()</td><td>DBConnection</td><td>None / Connection</td><td>Reads database credentials and returns a live java.sql.Connection to MySQL.</td></tr>
+        <tr><td>2</td><td>save(Candidate c)</td><td>CandidateDAOImpl</td><td>Candidate c / int</td><td>Executes INSERT query with PreparedStatement and returns generated candidate_id.</td></tr>
+        <tr><td>3</td><td>findById(int id)</td><td>CandidateDAOImpl</td><td>int id / Candidate</td><td>Queries candidates table by candidate_id and maps the result to Candidate object.</td></tr>
+        <tr><td>4</td><td>findAll()</td><td>CandidateDAOImpl</td><td>None / List&lt;Candidate&gt;</td><td>Retrieves all candidates from candidates table ordered by candidate_id.</td></tr>
+        <tr><td>5</td><td>findByEmail(String)</td><td>CandidateDAOImpl</td><td>String email / Candidate</td><td>Searches database for candidate with matching email to prevent duplicates.</td></tr>
+        <tr><td>6</td><td>findByMobile(String)</td><td>CandidateDAOImpl</td><td>String mobile / Candidate</td><td>Searches database for candidate with matching mobile to ensure uniqueness.</td></tr>
+        <tr><td>7</td><td>findByTechnology(...)</td><td>CandidateDAOImpl</td><td>String tech / List&lt;Candidate&gt;</td><td>Retrieves all candidates having a specific primary technology.</td></tr>
+        <tr><td>8</td><td>update(Candidate c)</td><td>CandidateDAOImpl</td><td>Candidate c / boolean</td><td>Updates an existing candidate's academic and personal details in MySQL.</td></tr>
+        <tr><td>9</td><td>deactivate(int id)</td><td>CandidateDAOImpl</td><td>int candidateId / boolean</td><td>Soft-deletes candidate by setting profile_status to 'INACTIVE'.</td></tr>
+        <tr><td>10</td><td>findOpenJobs()</td><td>JobDAOImpl</td><td>None / List&lt;Job&gt;</td><td>Executes SELECT * FROM jobs WHERE status='OPEN' to fetch active openings.</td></tr>
+        <tr><td>11</td><td>findById(int jobId)</td><td>JobDAOImpl</td><td>int jobId / Job</td><td>Fetches specific job criteria (cutoff percentage, backlogs, deadline) by job_id.</td></tr>
+        <tr><td>12</td><td>save(Application a)</td><td>ApplicationDAOImpl</td><td>Application a / int</td><td>Inserts a job application into applications table and returns generated application_id.</td></tr>
+        <tr><td>13</td><td>exists(int, int)</td><td>ApplicationDAOImpl</td><td>int candId, int jobId / boolean</td><td>Checks if application already exists for candidate and job to prevent duplicates.</td></tr>
+        <tr><td>14</td><td>findByCandidate(int)</td><td>ApplicationDAOImpl</td><td>int candidateId / List&lt;App&gt;</td><td>Retrieves all applications submitted by a specific candidate.</td></tr>
+        <tr><td>15</td><td>updateStatus(...)</td><td>ApplicationDAOImpl</td><td>int appId, String status / boolean</td><td>Updates application_status (e.g., SHORTLISTED, REJECTED) in MySQL.</td></tr>
+        <tr><td>16</td><td>addCandidate(...)</td><td>CandidateService</td><td>Candidate / int</td><td>Validates email, mobile, marks, backlogs, checks duplicates, then delegates to DAO.</td></tr>
+        <tr><td>17</td><td>applyForJob(...)</td><td>ApplicationService</td><td>int candId, int jobId / int</td><td>Coordinates application flow: verifies IDs, duplicate check, eligibility check, and saves.</td></tr>
+        <tr><td>18</td><td>getFailureReasons(...)</td><td>EligibilityService</td><td>Candidate c, Job j / List&lt;String&gt;</td><td>Evaluates student marks, passing year, backlogs against job criteria and returns errors.</td></tr>
+        <tr><td>19</td><td>isEligible(...)</td><td>EligibilityService</td><td>Candidate c, Job j / boolean</td><td>Returns true if getFailureReasons list is empty, confirming candidate meets all criteria.</td></tr>
+        <tr><td>20</td><td>candidateCountByTechnology()</td><td>ReportService</td><td>None / Map&lt;String, Integer&gt;</td><td>Runs GROUP BY query on candidates table to return student counts per technology.</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="part-title" style="margin-top: 10px;">Part D - Code Understanding</h3>
+    <h4 class="q-title">7. Select any 5 important classes/files and explain them.</h4>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th style="width: 5%;">No.</th>
+          <th style="width: 20%;">Class / File</th>
+          <th style="width: 35%;">Main Responsibility</th>
+          <th style="width: 25%;">Communicates With</th>
+          <th style="width: 15%;">DB Table (if any)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>RecruitmentApp.java</td><td>Runs the console menu loop, captures user choices via Scanner, and calls service layer.</td><td>All Service classes, JobDAO</td><td>None directly</td></tr>
+        <tr><td>2</td><td>CandidateService.java</td><td>Validates student inputs, verifies unique email/phone, and delegates persistence to DAO.</td><td>CandidateDAO, ValidationUtil</td><td>candidates</td></tr>
+        <tr><td>3</td><td>ApplicationService.java</td><td>Coordinates application submission: verifies existence, prevents duplicate, checks eligibility.</td><td>CandidateDAO, JobDAO, ApplicationDAO, EligibilityService</td><td>applications, candidates, jobs</td></tr>
+        <tr><td>4</td><td>EligibilityService.java</td><td>Business rule engine evaluating student percentage, passing year, and backlogs against job rules.</td><td>Candidate, Job models</td><td>None (in-memory)</td></tr>
+        <tr><td>5</td><td>CandidateDAOImpl.java</td><td>Low-level JDBC CRUD operations for candidates using PreparedStatement and ResultSet.</td><td>DBConnection, Candidate model</td><td>candidates</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="part-title" style="margin-top: 10px;">Part E - Existing Project Modification: Label / Menu Changes</h3>
+    <h4 class="q-title">8. Make at least 10 visible text changes in the project. Example: 'Enter Name' -&gt; 'What's Your Name?'.</h4>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th style="width: 5%;">No.</th>
+          <th style="width: 20%;">Screen / Menu</th>
+          <th style="width: 25%;">Existing Label</th>
+          <th style="width: 30%;">Changed Label</th>
+          <th style="width: 20%;">Reason</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>Main Console Header</td><td>RECRUITMENT &amp; PLACEMENT SYSTEM</td><td>CAMPUS RECRUITMENT &amp; PLACEMENT PORTAL (RPMS)</td><td>Makes header look formal and clearly indicates campus portal.</td></tr>
+        <tr><td>2</td><td>Main Menu Option 1</td><td>1. View Candidates</td><td>1. View All Registered Students</td><td>More specific terminology for campus placement environment.</td></tr>
+        <tr><td>3</td><td>Main Menu Option 2</td><td>2. Add Candidate</td><td>2. Register New Student Profile</td><td>Clarifies that this option registers a complete student profile.</td></tr>
+        <tr><td>4</td><td>Main Menu Option 3</td><td>3. View Open Jobs</td><td>3. View Active Job Openings</td><td>'Active' clarifies that only currently open jobs are displayed.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="page-footer">
+    <div>Kiran Academy | Java Project Understanding Assessment</div>
+    <div>Page 3</div>
+  </div>
+</div>
+
+<!-- ================= PAGE 4 ================= -->
+<div class="sheet-page" contenteditable="true">
+  <div class="page-header">
+    <div class="logo-area">
+      <div class="logo-title"><span class="logo-kiran">Kiran</span><span class="logo-academy">Academy</span></div>
+      <div class="logo-sub">IT Training & Placement</div>
+    </div>
+    <div class="header-enquiry">Enquiry: 8888809416</div>
+  </div>
+
+  <div class="content-area">
+    <table class="data-table" style="margin-top: 20px;">
+      <thead>
+        <tr>
+          <th style="width: 5%;">No.</th>
+          <th style="width: 20%;">Screen / Menu</th>
+          <th style="width: 25%;">Existing Label</th>
+          <th style="width: 30%;">Changed Label</th>
+          <th style="width: 20%;">Reason</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>5</td><td>Main Menu Option 4</td><td>4. Apply for Job</td><td>4. Submit Job Application</td><td>Standard professional term used in recruitment software.</td></tr>
+        <tr><td>6</td><td>Main Menu Option 5</td><td>5. Candidate Technology Report</td><td>5. Student Skill &amp; Tech Distribution Report</td><td>Explains that report summarizes counts by technical skills.</td></tr>
+        <tr><td>7</td><td>Candidate Form Input</td><td>Candidate Code: </td><td>Enter Student Roll No / Candidate Code: </td><td>Guides user that they can enter their college roll number.</td></tr>
+        <tr><td>8</td><td>Candidate Form Input</td><td>Percentage: </td><td>Enter Aggregate Graduation Percentage (%): </td><td>Avoids confusion between semester percentage and graduation total.</td></tr>
+        <tr><td>9</td><td>Candidate Form Input</td><td>Backlog Count: </td><td>Enter Number of Active Backlogs (0 if none): </td><td>Explicitly instructs candidates to enter 0 if they have no backlogs.</td></tr>
+        <tr><td>10</td><td>Exit Option Message</td><td>Application closed.</td><td>Thank you for using RPMS Portal. Session closed successfully!</td><td>Gives a polite, professional closing message instead of abrupt exit.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="page-footer">
+    <div>Kiran Academy | Java Project Understanding Assessment</div>
+    <div>Page 4</div>
+  </div>
+</div>
+
+<!-- ================= PAGE 5 ================= -->
+<div class="sheet-page" contenteditable="true">
+  <div class="page-header">
+    <div class="logo-area">
+      <div class="logo-title"><span class="logo-kiran">Kiran</span><span class="logo-academy">Academy</span></div>
+      <div class="logo-sub">IT Training & Placement</div>
+    </div>
+    <div class="header-enquiry">Enquiry: 8888809416</div>
+  </div>
+
+  <div class="content-area">
+    <h3 class="part-title">Part F - Personal Functional Modifications</h3>
+    <h4 class="q-title">9. Mention at least 5 code/functionality changes you personally made.</h4>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th style="width: 5%;">No.</th>
+          <th style="width: 25%;">Existing Functionality</th>
+          <th style="width: 45%;">Modification Done</th>
+          <th style="width: 25%;">File / Class Changed</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>Allowed any 10 digits for mobile without checking starting digit.</td><td>Enhanced regex to ^[6-9]\d{9}$ so only valid Indian mobile numbers starting with 6-9 are accepted.</td><td>ValidationUtil.java</td></tr>
+        <tr><td>2</td><td>Case-sensitive technology search (primary_technology=?).</td><td>Changed query to LOWER(primary_technology)=LOWER(?) and applied .trim() for flexible search.</td><td>CandidateDAOImpl.java</td></tr>
+        <tr><td>3</td><td>Generated plain random UUID substring (APP-XXXXXX).</td><td>Prefixed application code with current year and batch (APP-2026-XXXXXX) for organized drive tracking.</td><td>ApplicationService.java</td></tr>
+        <tr><td>4</td><td>Threw single-line joined string for ineligibility reasons.</td><td>Formatted multiple rejection reasons with clean bullet points (\n - ) for readable feedback.</td><td>EligibilityService.java</td></tr>
+        <tr><td>5</td><td>Logged plain text messages without severity tag or action type.</td><td>Enhanced log format with structured tags [TIMESTAMP] [INFO] [MODULE] for audit-ready log file.</td><td>ActivityLogService.java</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="part-title" style="margin-top: 10px;">Part G - Database Understanding</h3>
+    <h4 class="q-title">10. How many database tables are used?</h4>
+    <div class="stat-highlight">Total Tables: <u>17</u> (as defined in rpms_schema.sql)</div>
+
+    <h4 class="q-title">11. Write at least 10 tables and their purpose.</h4>
+    <table class="data-table" style="font-size: 8.5pt;">
+      <thead>
+        <tr>
+          <th style="width: 5%;">No.</th>
+          <th style="width: 22%;">Table Name</th>
+          <th style="width: 22%;">Primary Key</th>
+          <th style="width: 51%;">Purpose</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>candidates</td><td>candidate_id</td><td>Stores student academic and demographic details (name, marks, backlogs, tech, status).</td></tr>
+        <tr><td>2</td><td>companies</td><td>company_id</td><td>Stores recruiting company details (company name, industry, location, HR contact).</td></tr>
+        <tr><td>3</td><td>jobs</td><td>job_id</td><td>Stores job postings with eligibility criteria (package, cutoff marks, passing years, backlogs).</td></tr>
+        <tr><td>4</td><td>applications</td><td>application_id</td><td>Tracks candidate job applications, linking candidate to job with eligibility &amp; status.</td></tr>
+        <tr><td>5</td><td>skills</td><td>skill_id</td><td>Master table storing list of technical and soft skills (Java, Python, SQL, etc.).</td></tr>
+        <tr><td>6</td><td>candidate_skills</td><td>candidate_skill_id</td><td>Mapping table associating candidates with skills along with proficiency rating.</td></tr>
+        <tr><td>7</td><td>job_skills</td><td>job_skill_id</td><td>Mapping table storing mandatory and preferred skills required for a job profile.</td></tr>
+        <tr><td>8</td><td>interview_rounds</td><td>interview_id</td><td>Tracks interview schedules, round numbers (1, 2, 3), round types, and dates.</td></tr>
+        <tr><td>9</td><td>interview_feedback</td><td>feedback_id</td><td>Stores interviewer ratings, recommendations, and feedback for an interview round.</td></tr>
+        <tr><td>10</td><td>offers</td><td>offer_id</td><td>Records job offer letters issued to selected students with package LPA and status.</td></tr>
+      </tbody>
+    </table>
+
+    <h4 class="q-title">12. Write any 5 Foreign Key relationships.</h4>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th style="width: 30%;">Parent Table</th>
+          <th style="width: 35%;">Child Table</th>
+          <th style="width: 35%;">Foreign Key</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>roles</td><td>users</td><td>role_id</td></tr>
+        <tr><td>candidates</td><td>applications</td><td>candidate_id</td></tr>
+        <tr><td>jobs</td><td>applications</td><td>job_id</td></tr>
+        <tr><td>companies</td><td>jobs</td><td>company_id</td></tr>
+        <tr><td>applications</td><td>offers</td><td>application_id</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="part-title" style="margin-top: 10px;">Part H - JDBC Understanding</h3>
+    <h4 class="q-title">13. Find one real example of each from your project.</h4>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th style="width: 25%;">Item</th>
+          <th style="width: 75%;">Example from Project</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Connection</td><td><code>Connection con = DBConnection.getConnection();</code> (DriverManager.getConnection(URL, USER, PASSWORD))</td></tr>
+        <tr><td>PreparedStatement</td><td><code>PreparedStatement ps = con.prepareStatement("SELECT * FROM candidates WHERE candidate_id=?"); ps.setInt(1, id);</code></td></tr>
+        <tr><td>ResultSet</td><td><code>ResultSet rs = ps.executeQuery(); while (rs.next()) { list.add(map(rs)); }</code></td></tr>
+        <tr><td>INSERT</td><td><code>INSERT INTO candidates (candidate_code, full_name, email, mobile, qualification, passing_year, percentage, backlog_count, primary_technology, profile_status, placement_status) VALUES (?,?,?,?,?,?,?,?,?,'ACTIVE','NOT_PLACED');</code></td></tr>
+        <tr><td>UPDATE</td><td><code>UPDATE candidates SET full_name=?, qualification=?, passing_year=?, percentage=?, backlog_count=?, primary_technology=? WHERE candidate_id=?;</code></td></tr>
+        <tr><td>SELECT</td><td><code>SELECT primary_technology, COUNT(*) total FROM candidates GROUP BY primary_technology ORDER BY total DESC;</code></td></tr>
+      </tbody>
+    </table>
+
+    <h4 class="q-title">14. Why is PreparedStatement used in your project?</h4>
+  </div>
+
+  <div class="page-footer">
+    <div>Kiran Academy | Java Project Understanding Assessment</div>
+    <div>Page 5</div>
+  </div>
+</div>
+
+<!-- ================= PAGE 6 ================= -->
+<div class="sheet-page" contenteditable="true">
+  <div class="page-header">
+    <div class="logo-area">
+      <div class="logo-title"><span class="logo-kiran">Kiran</span><span class="logo-academy">Academy</span></div>
+      <div class="logo-sub">IT Training & Placement</div>
+    </div>
+    <div class="header-enquiry">Enquiry: 8888809416</div>
+  </div>
+
+  <div class="content-area">
+    <div class="text-answer" style="margin-top: 25px; line-height: 1.7;">
+      <strong>In my project, I used PreparedStatement instead of Statement for three main reasons:</strong><br><br>
+      <strong>1. Prevents SQL Injection Attacks:</strong> When using normal Statement with string concatenation (e.g. <code>"WHERE email = '" + email + "'"</code>), malicious characters entered by a user can alter query logic and hack the database. With PreparedStatement, values are passed using placeholders (<code>?</code>) and the database treats them strictly as plain literal data, never as executable SQL code.<br><br>
+      <strong>2. Pre-compilation and Better Performance:</strong> In PreparedStatement, the database parses, compiles, and optimizes the SQL query template only once. When executing the same query multiple times with different values (such as adding multiple candidates or checking applications), the database reuses the pre-compiled execution plan, which is much faster.<br><br>
+      <strong>3. Clean Parameter Handling and Type Safety:</strong> It automatically escapes special characters (like quotes in names) and maps Java data types (such as LocalDate, double, int) directly to MySQL column types without messy string conversions or syntax errors.
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <div>Kiran Academy | Java Project Understanding Assessment</div>
+    <div>Page 6</div>
+  </div>
+</div>
+
+<!-- ================= PAGE 7 ================= -->
+<div class="sheet-page" contenteditable="true">
+  <div class="page-header">
+    <div class="logo-area">
+      <div class="logo-title"><span class="logo-kiran">Kiran</span><span class="logo-academy">Academy</span></div>
+      <div class="logo-sub">IT Training & Placement</div>
+    </div>
+    <div class="header-enquiry">Enquiry: 8888809416</div>
+  </div>
+
+  <div class="content-area">
+    <h3 class="part-title">Part I - Project Workflow</h3>
+    <h4 class="q-title">15. Explain one complete workflow from start to finish. Mention the files/classes/functions and database tables involved.</h4>
+    <div class="text-answer" style="font-size: 9pt; line-height: 1.45;">
+      <strong>Complete Candidate Job Application Workflow:</strong><br>
+      <strong>1. Viewing Open Jobs (RecruitmentApp.java):</strong> The user starts the application and selects Option 3 ('View Open Jobs'). The application calls <code>jobDAO.findOpenJobs()</code>. In <code>JobDAOImpl.java</code>, a SELECT query runs on the <strong>jobs</strong> table (<code>WHERE status='OPEN'</code>) and lists available jobs with salary package, cut-off percentage, allowed passing years, and maximum backlogs.<br>
+      <strong>2. Initiating Application (RecruitmentApp.java):</strong> The user selects Option 4 ('Apply for Job'). The console prompts for Candidate ID and Job ID, and calls <code>applicationService.applyForJob(candidateId, jobId)</code>.<br>
+      <strong>3. Verifying Existence (ApplicationService.java):</strong> <code>ApplicationService</code> calls <code>candidateDAO.findById(candidateId)</code> to fetch the candidate from the <strong>candidates</strong> table (throws <code>CandidateNotFoundException</code> if null), and calls <code>jobDAO.findById(jobId)</code> to fetch the job from the <strong>jobs</strong> table (throws <code>JobNotFoundException</code> if null).<br>
+      <strong>4. Duplicate Check (ApplicationDAOImpl.java):</strong> <code>ApplicationService</code> calls <code>applicationDAO.exists(candidateId, jobId)</code> which executes <code>SELECT 1 FROM applications WHERE candidate_id=? AND job_id=?</code> on the <strong>applications</strong> table. If found, it throws <code>DuplicateApplicationException</code>.<br>
+      <strong>5. Eligibility Validation (EligibilityService.java):</strong> <code>ApplicationService</code> invokes <code>eligibilityService.getFailureReasons(candidate, job)</code>. This checks: profile is 'ACTIVE', job is 'OPEN', deadline has not passed, candidate percentage &gt;= min percentage, passing year is in range, and backlogs &lt;= max backlogs. If any rule fails, <code>CandidateNotEligibleException</code> is thrown with all reasons.<br>
+      <strong>6. Saving Record (ApplicationDAOImpl.java):</strong> If eligible, an <code>Application</code> object is created with generated code (e.g. <code>APP-XXXXXX</code>), eligibility 'ELIGIBLE', and status 'APPLIED'. It is saved into the <strong>applications</strong> table using <code>PreparedStatement.RETURN_GENERATED_KEYS</code>, returning the new <code>application_id</code>.<br>
+      <strong>7. Confirmation &amp; Logging (ActivityLogService.java):</strong> The console prints the created Application ID and calls <code>logService.log()</code> to append a timestamped audit record in <code>activity_log.txt</code>.
+    </div>
+
+    <h3 class="part-title" style="margin-top: 10px;">Part J - Debugging and Learning</h3>
+    <h4 class="q-title">16. Write 3 problems you faced while running or modifying the project.</h4>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th style="width: 25%;">Problem</th>
+          <th style="width: 35%;">Reason</th>
+          <th style="width: 40%;">How You Fixed It</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>ClassNotFoundException: com.mysql.cj.jdbc.Driver</td><td>MySQL Connector/J JAR was missing from the Eclipse project build path by default.</td><td>Added mysql-connector-j-8.x.jar in Eclipse via Project Properties &gt; Java Build Path &gt; Libraries &gt; Classpath &gt; Add External JARs.</td></tr>
+        <tr><td>SQLException: Access denied for user 'root'@'localhost'</td><td>Default password in DBConnection.java was "root123", which did not match my local MySQL server password.</td><td>Opened DBConnection.java in package com.kiranacademy.rpms.util and updated PASSWORD to match my local MySQL root password.</td></tr>
+        <tr><td>Scanner input skipping nextLine() after reading numbers</td><td>Using sc.nextInt() followed by sc.nextLine() left a newline character in buffer, skipping the next text prompt.</td><td>Replaced all nextInt()/nextDouble() with Integer.parseInt(sc.nextLine()) and Double.parseDouble(sc.nextLine()) to cleanly consume lines.</td></tr>
+      </tbody>
+    </table>
+
+    <h4 class="q-title">17. Write 3 things you did not understand initially but understand now.</h4>
+    <div class="text-answer" style="font-size: 9pt; line-height: 1.45;">
+      <strong>1. Layered Architecture:</strong> I used to write SQL queries directly inside main() or model classes. Working on RPMS taught me why we separate Model (data holders), DAO (database operations), Service (business rules), and App (user interface) layers so code remains organized and maintainable.<br>
+      <strong>2. PreparedStatement with Generated Keys:</strong> I learned how to use <code>Statement.RETURN_GENERATED_KEYS</code> and <code>ps.getGeneratedKeys()</code> to retrieve the auto-incremented primary key immediately after an INSERT without needing a second query.<br>
+      <strong>3. Custom Business Exceptions:</strong> I learned how creating custom unchecked exceptions like <code>CandidateNotEligibleException</code> and <code>DuplicateApplicationException</code> helps handle business validation failures cleanly and display user-friendly error messages.
+    </div>
+
+    <h3 class="part-title" style="margin-top: 10px;">Part K - GitHub Verification</h3>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th style="width: 30%;">GitHub Item</th>
+          <th style="width: 70%;">Details</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Repository URL</td><td>https://github.com/VishwajeetPatil27/Internship-program-by-kiran</td></tr>
+        <tr><td>Total Commits</td><td>4 commits (plus project updates)</td></tr>
+        <tr><td>Date of First Commit</td><td>2026-10-14</td></tr>
+        <tr><td>Date of Latest Commit</td><td>2026-10-29</td></tr>
+      </tbody>
+    </table>
+
+    <h4 class="q-title">18. Mention at least 5 commits that represent your own modifications.</h4>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th style="width: 35%;">Commit Message</th>
+          <th style="width: 65%;">What Was Changed</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>first commit</td><td>Added initial core Java internship practice files (task01_ShoppingBill.java, task1.java).</td></tr>
+        <tr><td>task 02 cabbookingChatBot</td><td>Implemented console cab booking chatbot application with ride and fare calculation (CabBookingChatbot.java).</td></tr>
+        <tr><td>recruitment-placement-ui task</td><td>Added complete HTML/CSS responsive web UI prototype for RPMS (dashboard, candidates, jobs, applications).</td></tr>
+        <tr><td>feat: setup rpms eclipse project with mysql jdbc layer</td><td>Set up Eclipse project structure, DBConnection.java, MySQL schema scripts, and CandidateDAO and JobDAO implementations.</td></tr>
+        <tr><td>feat: implement eligibility service, application flow and validation</td><td>Added EligibilityService, ApplicationService, custom business exceptions, ValidationUtil, and activity logging.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="page-footer">
+    <div>Kiran Academy | Java Project Understanding Assessment</div>
+    <div>Page 7</div>
+  </div>
+</div>
+
+<!-- ================= PAGE 8 ================= -->
+<div class="sheet-page" contenteditable="true">
+  <div class="page-header">
+    <div class="logo-area">
+      <div class="logo-title"><span class="logo-kiran">Kiran</span><span class="logo-academy">Academy</span></div>
+      <div class="logo-sub">IT Training & Placement</div>
+    </div>
+    <div class="header-enquiry">Enquiry: 8888809416</div>
+  </div>
+
+  <div class="content-area">
+    <h3 class="part-title">Part L - Live Viva: Prove That You Understand Your Project</h3>
+    <table class="data-table" style="font-size: 8.2pt;">
+      <thead>
+        <tr>
+          <th style="width: 4%;">No.</th>
+          <th style="width: 44%;">Viva Task / Question</th>
+          <th style="width: 52%;">Evaluator Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>Which file/class starts your application?</td><td>RecruitmentApp.java in package com.kiranacademy.rpms.app. It contains the main() method.</td></tr>
+        <tr><td>2</td><td>If the database password changes, which file must be modified?</td><td>DBConnection.java in com.kiranacademy.rpms.util (modify PASSWORD static constant).</td></tr>
+        <tr><td>3</td><td>Which function/method inserts a new candidate or main business record?</td><td>save(Candidate c) in CandidateDAOImpl.java for candidates; save(Application a) in ApplicationDAOImpl.java for applications.</td></tr>
+        <tr><td>4</td><td>Where is duplicate data/application prevented?</td><td>ApplicationService.java using applicationDAO.exists(candId, jobId) which throws DuplicateApplicationException. Also MySQL UNIQUE (cand_id, job_id).</td></tr>
+        <tr><td>5</td><td>Which class/function checks the main business validation or eligibility?</td><td>EligibilityService.java in method getFailureReasons(Candidate c, Job j).</td></tr>
+        <tr><td>6</td><td>Which table stores applications or core transactions?</td><td>applications table in MySQL database.</td></tr>
+        <tr><td>7</td><td>Which table stores interview/process information, if applicable?</td><td>interview_rounds table stores interview rounds, and interview_feedback stores ratings.</td></tr>
+        <tr><td>8</td><td>If one important class/file is deleted, what functionality will stop?</td><td>If DBConnection.java is deleted, entire DB connectivity stops. If EligibilityService.java is deleted, job application flow stops.</td></tr>
+        <tr><td>9</td><td>Show one SQL query from your project and explain it.</td><td><code>SELECT primary_technology, COUNT(*) total FROM candidates GROUP BY primary_technology ORDER BY total DESC;</code> (Groups students by tech skill, counts them, sorts descending).</td></tr>
+        <tr><td>10</td><td>Show one function/method that you personally modified.</td><td>ValidationUtil.isValidMobile(String mobile) using regex <code>^[6-9]\d{9}$</code> to ensure valid 10-digit Indian mobile numbers.</td></tr>
+        <tr><td>11</td><td>Change one menu label in front of the evaluator.</td><td>In RecruitmentApp.java, change <code>"1. View Candidates"</code> to <code>"1. View All Registered Students"</code>, save and re-run.</td></tr>
+        <tr><td>12</td><td>Add one small validation in front of the evaluator.</td><td>Add <code>isValidFullName(String name)</code> in ValidationUtil.java (checks length &gt;= 3) and call it in CandidateService.addCandidate().</td></tr>
+        <tr><td>13</td><td>Find one database record from the application.</td><td>Option 1 in RecruitmentApp menu, or SQL: <code>SELECT * FROM candidates WHERE candidate_id=1;</code> (retrieves 'Rahul Patil').</td></tr>
+        <tr><td>14</td><td>Explain one exception used in the project.</td><td>CandidateNotEligibleException (custom unchecked exception thrown when student fails percentage/backlog criteria).</td></tr>
+        <tr><td>15</td><td>Explain the complete project workflow from start to finish.</td><td>Candidate registers -&gt; Company posts job -&gt; Candidate views jobs -&gt; Applies -&gt; System validates criteria &amp; duplicates -&gt; Saves application -&gt; Logs action.</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="part-title" style="margin-top: 10px;">Evaluation - 100 Marks</h3>
+    <table class="data-table" style="font-size: 8.5pt;">
+      <thead>
+        <tr>
+          <th style="width: 75%;">Assessment Area</th>
+          <th style="width: 25%;">Marks</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Project structure understanding</td><td>10</td></tr>
+        <tr><td>Classes / Python files</td><td>10</td></tr>
+        <tr><td>20 functions / methods</td><td>15</td></tr>
+        <tr><td>Database understanding</td><td>15</td></tr>
+        <tr><td>Label / menu modifications</td><td>10</td></tr>
+        <tr><td>5 functional modifications</td><td>15</td></tr>
+        <tr><td>Workflow understanding</td><td>10</td></tr>
+        <tr><td>GitHub commits</td><td>5</td></tr>
+        <tr><td>Problems faced / learning</td><td>5</td></tr>
+        <tr><td>Live viva / modification</td><td>5</td></tr>
+        <tr><td><strong>TOTAL</strong></td><td><strong>100</strong></td></tr>
+      </tbody>
+    </table>
+
+    <div class="eval-score-box">
+      <div>Evaluator Signature: ____________________________</div>
+      <div>Final Score: ______ / 100</div>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <div>Kiran Academy | Java Project Understanding Assessment</div>
+    <div>Page 8</div>
+  </div>
+</div>
+
+</body>
+</html>

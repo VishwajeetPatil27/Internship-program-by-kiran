@@ -1,0 +1,604 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Learning Showcase</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #263247;
+            line-height: 1.7;
+        }
+
+        header {
+            background: linear-gradient(135deg, #101d3a, #2458a6);
+            color: white;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #dbeafe;
+        }
+
+        nav {
+            background: #172b4d;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 8px 12px;
+            font-size: 14px;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            color: #69d5ff;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 30px auto;
+        }
+
+        .section {
+            background: white;
+            padding: 28px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+        }
+
+        h2 {
+            color: #174b91;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #e1eafa;
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            color: #2458a6;
+            margin: 12px 0;
+        }
+
+        .highlight {
+            background: #eaf3ff;
+            padding: 15px;
+            border-left: 4px solid #2463b4;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: #f2f6fc;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid #e0e8f4;
+        }
+
+        .card h3 {
+            margin-top: 0;
+        }
+
+        ul, ol, dl {
+            margin-left: 25px;
+        }
+
+        dt {
+            font-weight: bold;
+            color: #174b91;
+        }
+
+        dd {
+            margin-bottom: 10px;
+        }
+
+        a {
+            color: #1765b5;
+        }
+
+        .demo-image {
+            width: 100%;
+            max-width: 400px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #d8e1ed;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background: #1e4f91;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background: #f1f5fb;
+        }
+
+        form {
+            max-width: 600px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 11px;
+            margin: 7px 0 15px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: auto;
+            margin-right: 7px;
+        }
+
+        button {
+            background: #1d5ba8;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #123c76;
+        }
+
+        footer {
+            background: #142440;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 30px;
+        }
+
+        @media(max-width: 600px) {
+            header h1 {
+                font-size: 27px;
+            }
+
+            nav a {
+                margin: 5px;
+            }
+
+            .section {
+                padding: 18px;
+            }
+
+            table {
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header id="home">
+        <h1>HTML Learning Showcase</h1>
+        <p>My Internship Learning Journey | HTML Fundamentals</p>
+        <p>Learning • Practising • Creating</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#basic">Basic HTML</a>
+        <a href="#formatting">Formatting</a>
+        <a href="#lists">Lists</a>
+        <a href="#media">Media</a>
+        <a href="#forms">Forms</a>
+        <a href="#table">Tables</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main class="container">
+
+        <!-- INTRODUCTION -->
+        <section class="section">
+            <h2>Welcome to My HTML Project</h2>
+
+            <p>
+                HTML stands for <b>HyperText Markup Language</b>.
+                It is used to create the structure of web pages.
+            </p>
+
+            <p>
+                During my internship, I learned different HTML tags
+                and practised them by creating individual programs.
+                This webpage combines those concepts into one project.
+            </p>
+
+        </section>
+
+        <!-- BASIC HTML -->
+        <section class="section" id="basic">
+            <h2>1. Basic HTML & Heading Tags</h2>
+
+            <h1>Heading 1 - Main Heading</h1>
+            <h2>Heading 2 - Section Heading</h2>
+            <h3>Heading 3 - Subheading</h3>
+            <h4>Heading 4</h4>
+            <h5>Heading 5</h5>
+            <h6>Heading 6</h6>
+
+            <p>This is an example of a paragraph using the p tag.</p>
+
+            <p>
+                HTML elements are written using opening and closing tags.
+                <br>
+                The br tag creates a line break.
+            </p>
+
+            <hr>
+
+            <p>This line is separated using the horizontal rule tag.</p>
+        </section>
+
+        <!-- TEXT FORMATTING -->
+        <section class="section" id="formatting">
+            <h2>2. HTML Text Formatting Tags</h2>
+
+            <p><b>Bold Text</b> - Using b tag</p>
+            <p><strong>Important Text</strong> - Using strong tag</p>
+            <p><i>Italic Text</i> - Using i tag</p>
+            <p><em>Emphasized Text</em> - Using em tag</p>
+            <p><u>Underlined Text</u> - Using u tag</p>
+            <p><mark>Highlighted Text</mark> - Using mark tag</p>
+            <p><small>Small Text</small> - Using small tag</p>
+            <p><del>Deleted Text</del> - Using del tag</p>
+            <p><ins>Inserted Text</ins> - Using ins tag</p>
+            <p>H<sub>2</sub>O - Subscript example</p>
+            <p>10<sup>2</sup> - Superscript example</p>
+
+            <pre>
+This is preformatted text.
+It preserves spaces and line breaks.
+            </pre>
+
+            <p>Example of computer code: <code>print("Hello World");</code></p>
+        </section>
+
+        <!-- LISTS -->
+        <section class="section" id="lists">
+            <h2>3. HTML Lists</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Unordered List</h3>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>Java</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>Ordered List</h3>
+                    <ol>
+                        <li>Learn HTML</li>
+                        <li>Learn CSS</li>
+                        <li>Learn JavaScript</li>
+                        <li>Build Projects</li>
+                    </ol>
+                </div>
+
+                <div class="card">
+                    <h3>Description List</h3>
+                    <dl>
+                        <dt>HTML</dt>
+                        <dd>Structure of a webpage.</dd>
+
+                        <dt>CSS</dt>
+                        <dd>Styling of a webpage.</dd>
+
+                        <dt>JavaScript</dt>
+                        <dd>Functionality of a webpage.</dd>
+                    </dl>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- HYPERLINKS -->
+        <section class="section">
+            <h2>4. HTML Hyperlinks</h2>
+
+            <p>Hyperlinks connect one webpage to another.</p>
+
+            <p>
+                <a href="https://www.google.com" target="_blank">
+                    Visit Google
+                </a>
+            </p>
+
+            <p>
+                <a href="https://www.w3schools.com/html/" target="_blank">
+                    Learn HTML on W3Schools
+                </a>
+            </p>
+
+            <p>
+                <a href="#home">Go back to Home</a>
+            </p>
+        </section>
+
+        <!-- HTML ENTITIES -->
+        <section class="section">
+            <h2>5. HTML Entities</h2>
+
+            <p>Copyright: &copy;</p>
+            <p>Registered: &reg;</p>
+            <p>Trademark: &trade;</p>
+            <p>Less than: &lt;</p>
+            <p>Greater than: &gt;</p>
+            <p>Ampersand: &amp;</p>
+            <p>Non-breaking space: Hello&nbsp;World</p>
+            <p>Rupee symbol: &#8377;</p>
+        </section>
+
+        <!-- IMAGES AND AUDIO -->
+        <section class="section" id="media">
+            <h2>6. Images and Audio</h2>
+
+            <h3>Image Tag</h3>
+
+            <p>
+                The img tag is used to display images on a webpage.
+            </p>
+
+            <img
+                src="images/demo.jpg"
+                alt="HTML learning demonstration image"
+                class="demo-image"
+            >
+
+            <h3>Audio Tag</h3>
+
+            <p>
+                The audio tag allows us to play audio files.
+            </p>
+
+            <audio controls>
+                <source src="audio/demo.mp3" type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+        </section>
+
+        <!-- TABLE -->
+        <section class="section" id="table">
+            <h2>7. HTML Table</h2>
+
+            <p>Example of student information using HTML table tags.</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Sr. No.</th>
+                        <th>Technology</th>
+                        <th>Category</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>HTML</td>
+                        <td>Frontend</td>
+                        <td>Completed</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>CSS</td>
+                        <td>Frontend</td>
+                        <td>Learning</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>JavaScript</td>
+                        <td>Programming</td>
+                        <td>Upcoming</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- FORM 1 -->
+        <section class="section" id="forms">
+            <h2>8. HTML Form - Registration Form</h2>
+
+            <form id="registrationForm">
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" placeholder="Enter password" required>
+
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob">
+
+                <label for="course">Select Course:</label>
+                <select id="course">
+                    <option>HTML</option>
+                    <option>CSS</option>
+                    <option>JavaScript</option>
+                    <option>Java</option>
+                </select>
+
+                <p><b>Gender:</b></p>
+
+                <label>
+                    <input type="radio" name="gender" value="Male">
+                    Male
+                </label>
+
+                <label>
+                    <input type="radio" name="gender" value="Female">
+                    Female
+                </label>
+
+                <br><br>
+
+                <label>
+                    <input type="checkbox" required>
+                    I agree to the terms and conditions.
+                </label>
+
+                <br><br>
+
+                <button type="submit">Submit Registration</button>
+                <button type="reset">Reset Form</button>
+
+            </form>
+        </section>
+
+        <!-- FORM 2 -->
+        <section class="section">
+            <h2>9. HTML Feedback Form</h2>
+
+            <form id="feedbackForm">
+
+                <label for="feedbackName">Your Name:</label>
+                <input type="text" id="feedbackName" required>
+
+                <label for="rating">Rate Your Learning Experience:</label>
+                <select id="rating">
+                    <option>Excellent</option>
+                    <option>Very Good</option>
+                    <option>Good</option>
+                    <option>Average</option>
+                </select>
+
+                <label for="message">Your Feedback:</label>
+                <textarea id="message" rows="5"
+                    placeholder="Write your feedback here..."
+                    required></textarea>
+
+                <button type="submit">Send Feedback</button>
+
+            </form>
+        </section>
+
+        <!-- EXTRA HTML ELEMENTS -->
+        <section class="section">
+            <h2>10. Additional HTML Elements</h2>
+
+            <article>
+                <h3>Article Tag</h3>
+                <p>
+                    The article element represents independent,
+                    self-contained content.
+                </p>
+            </article>
+
+            <details>
+                <summary>What did I learn during my internship?</summary>
+                <p>
+                    I learned HTML structure, formatting, lists,
+                    tables, forms, hyperlinks, images and audio.
+                </p>
+            </details>
+
+            <blockquote>
+                "Great websites begin with strong fundamentals."
+            </blockquote>
+        </section>
+
+        <!-- CONCLUSION -->
+        <section class="section" id="contact">
+            <h2>My Learning Conclusion</h2>
+
+            <p>
+                Through this HTML internship practice, I gained
+                practical knowledge of HTML elements and their
+                implementation.
+            </p>
+
+            <p>
+                This project combines the concepts I learned
+                and demonstrates my understanding of basic
+                webpage development.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>HTML Learning Showcase</h3>
+        <p>Created as part of my Internship Program</p>
+        <p>Learning Today, Building Tomorrow!</p>
+        <p>&copy; 2026 Create by Vishwajeet S Patil| All Rights Reserved</p>
+    </footer>
+
+    <script>
+        document.getElementById("registrationForm")
+            .addEventListener("submit", function(event) {
+                event.preventDefault();
+                alert("Registration form submitted successfully!");
+            });
+
+        document.getElementById("feedbackForm")
+            .addEventListener("submit", function(event) {
+                event.preventDefault();
+                alert("Thank you for your feedback!");
+            });
+    </script>
+
+</body>
+</html>
